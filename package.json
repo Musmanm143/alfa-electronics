@@ -1,0 +1,1 @@
+{"description":"Alfa Electronics business software — PCB repairing, air cooler sale, spare parts, service","engines":{"node":">=18"},"main":"server.js","name":"alfa-electronics","scripts":{"start":"node server.js","test":"node tests/api.test.js"},"version":"0.1.0"}
